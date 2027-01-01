@@ -1,0 +1,25 @@
+step,stage,presentation,notation_shown,tonality,function,meter,difficulty,degrees,solfege,midi,rhythm_durations,rhythm_syllables
+1,aural_oral,echo on a neutral syllable,False,major,tonic,duple,2,5-1-3-1,sol-do-mi-do,67-60-64-60,0.75-0.25-0.25-0.75,du-di-du-da
+2,aural_oral,echo on a neutral syllable,False,major,tonic,duple,2,1-2-1-5,do-re-do-sol,60-62-60-67,1.0-0.75-0.25,du-du-di
+3,aural_oral,echo on a neutral syllable,False,major,tonic,duple,2,3-5-6-1,mi-sol-la-do,64-67-69-60,0.5-0.5-0.75-0.25,du-de-du-di
+4,aural_oral,echo on a neutral syllable,False,major,tonic,duple,2,3-5-1-5,mi-sol-do-sol,64-67-60-67,0.75-0.25-1.0,du-di-du
+5,verbal_association,echo with solfege / rhythm syllables,False,major,tonic,duple,2,6-3-5-6,la-mi-sol-la,69-64-67-69,0.75-0.25-0.25-0.75,du-di-du-da
+6,verbal_association,echo with solfege / rhythm syllables,False,major,tonic,duple,2,3-5-3-5,mi-sol-mi-sol,64-67-64-67,0.25-0.75-0.25-0.75,du-da-du-da
+7,verbal_association,echo with solfege / rhythm syllables,False,major,tonic,duple,2,5-1-4-3,sol-do-fa-mi,67-60-65-64,1.0-0.25-0.75,du-du-da
+8,verbal_association,echo with solfege / rhythm syllables,False,major,tonic,duple,2,1-5-1-4,do-sol-do-fa,60-67-60-65,1.0-0.25-0.75,du-du-da
+9,partial_synthesis,"identify tonality, meter and function",False,major,tonic,duple,2,5-1-2-1,sol-do-re-do,67-60-62-60,0.5-0.5-0.75-0.25,du-de-du-di
+10,partial_synthesis,"identify tonality, meter and function",False,major,tonic,duple,2,3-5-1-6,mi-sol-do-la,64-67-60-69,0.75-0.25-0.25-0.75,du-di-du-da
+11,partial_synthesis,"identify tonality, meter and function",False,major,tonic,duple,2,7-1-4-3,ti-do-fa-mi,71-60-65-64,0.25-0.75-0.5-0.5,du-da-du-de
+12,partial_synthesis,"identify tonality, meter and function",False,major,tonic,duple,2,5-6-3-4,sol-la-mi-fa,67-69-64-65,0.25-0.75-0.25-0.75,du-da-du-da
+13,symbolic_association,read the pattern from notation,True,major,tonic,duple,2,6-1-5-3,la-do-sol-mi,69-60-67-64,1.0-1.0,du-du
+14,symbolic_association,read the pattern from notation,True,major,tonic,duple,2,1-7-1-4,do-ti-do-fa,60-71-60-65,0.25-0.75-0.25-0.75,du-da-du-da
+15,symbolic_association,read the pattern from notation,True,major,tonic,duple,2,7-5-3-5,ti-sol-mi-sol,71-67-64-67,1.0-1.0,du-du
+16,symbolic_association,read the pattern from notation,True,major,tonic,duple,2,1-5-1-5,do-sol-do-sol,60-67-60-67,1.0-0.75-0.25,du-du-di
+17,composite_synthesis,"read, write and perform the pattern",True,major,tonic,duple,2,5-1-2-7,sol-do-re-ti,67-60-62-71,0.5-0.5-0.75-0.25,du-de-du-di
+18,composite_synthesis,"read, write and perform the pattern",True,major,tonic,duple,2,1-7-6-1,do-ti-la-do,60-71-69-60,0.75-0.25-0.25-0.75,du-di-du-da
+19,composite_synthesis,"read, write and perform the pattern",True,major,tonic,duple,2,3-5-1-6,mi-sol-do-la,64-67-60-69,0.25-0.75-1.0,du-da-du
+20,composite_synthesis,"read, write and perform the pattern",True,major,tonic,duple,2,5-3-6-3,sol-mi-la-mi,67-64-69-64,0.25-0.75-0.5-0.5,du-da-du-de
+21,inference,improvise a response pattern,False,major,tonic,duple,2,7-1-7-1,ti-do-ti-do,71-60-71-60,0.25-0.75-0.5-0.5,du-da-du-de
+22,inference,improvise a response pattern,False,major,tonic,duple,2,3-1-7-3,mi-do-ti-mi,64-60-71-64,0.5-0.5-0.25-0.75,du-de-du-da
+23,inference,improvise a response pattern,False,major,tonic,duple,2,5-2-3-7,sol-re-mi-ti,67-62-64-71,0.75-0.25-0.5-0.5,du-di-du-de
+24,inference,improvise a response pattern,False,major,tonic,duple,2,3-1-6-3,mi-do-la-mi,64-60-69-64,0.5-0.5-1.0,du-de-du
