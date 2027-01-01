@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AudiationSeq: reproducible audiation pattern generation, sequencing, response scoring and Orff ensemble arrangement"
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+authors:
+  - family-names: Shen
+    given-names: Yu-Cheng
+    orcid: "https://orcid.org/0000-0001-8801-8413"
+repository-code: "https://github.com/yu-cheng-shen/audiationseq"
+abstract: >-
+  A configurable Python toolkit that generates tonal and rhythm
+  patterns classified by tonality, meter and harmonic function,
+  sequences them through Gordon's skill-learning stages, scores
+  symbolic student responses, and arranges patterns into layered
+  Orff Schulwerk ensemble parts, with CSV/JSON protocol, MIDI and
+  MusicXML export. Protocols reproduce exactly from a configuration
+  and seed.
+keywords:
+  - music education
+  - audiation
+  - Music Learning Theory
+  - Orff Schulwerk
+  - pattern generation
+  - reproducible research

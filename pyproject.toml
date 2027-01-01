@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audiationseq"
+version = "1.0.0"
+description = "Reproducible audiation pattern generation, sequencing, response scoring and Orff ensemble arrangement based on Music Learning Theory"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+examples = ["matplotlib"]
+test = ["pytest"]
+
+[tool.setuptools]
+py-modules = ["audiationseq"]
+
+[tool.setuptools.package-dir]
+"" = "src"
